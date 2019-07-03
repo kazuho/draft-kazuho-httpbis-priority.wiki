@@ -1,6 +1,6 @@
 # Rough ideas for how to reprioritize in the header-based priority world.
 
-Problem: how to request reprioritizion of responses that are in flight?
+Problem: how to request reprioritizion of responses that are in flight? Once a request is sent, there is no way to send more Priority headers.
 
 ## A new frame
 
