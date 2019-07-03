@@ -21,6 +21,8 @@ For the frame payload, some options spring to mind:
   * General problem: duplication of header-style meaning two sets of specification types and parser
   * Extension: unknown parameters are ignored.
 
+@LPardue preference at time of writing is option 1.
+
 ### Using a HEADER-PRIORITY frame
 A `HEADER-PRIORITY` frame needs to identify the resource that it can reprioritize. The initial suggestion is that the frame is sent on the control stream and carries a Stream ID related to the response that is the target for reprioritization. Aside: sending this frame on the request stream is not feasible because the client closes stream once it finalizes the request. Changing this is a critical HTTP/2 behaviour extension and will have friction to adoption.
 
